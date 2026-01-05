@@ -425,13 +425,13 @@ See the [LICENSE](LICENSE) file for details.
 
 ## 👥 Team
 
-**Team 26 - CS399, 2025 S2**  
-- Sam kxia431@aucklanduni.ac.nz
-- Neil nhua011@aucklanduni.ac.nz
-- John jsar578@aucklanduni.ac.nz
-- Joe zzho256@aucklanduni.ac.nz
-- Weizhou wxue638@aucklanduni.ac.nz
-- Miko mbac863@aucklanduni.ac.nz
+**Team 26 - Magnificent six, 2025 S2**  
+- Sam kxia431
+- Neil nhua011
+- John jsar578
+- Joe zzho256
+- Benjamin(Weizhou) Xue wxue638
+- Miko mbac863
 
 Faculty of Computer Science  
 University of Auckland
