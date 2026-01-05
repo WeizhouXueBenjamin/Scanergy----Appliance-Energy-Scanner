@@ -1,0 +1,10 @@
+{
+  "name": "capstone-project-s2-2025-team-26-1",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "test:backend": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File scripts/test-all.ps1 -SkipFrontend",
+    "test:frontend": "cd frontend && npx playwright test",
+    "test:all": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File scripts/test-all.ps1"
+  }
+}

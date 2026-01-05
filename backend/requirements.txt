@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+alembic
+pydantic
+python-dotenv
+email-validator
+python-multipart
+sentry-sdk

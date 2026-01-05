@@ -1,0 +1,89 @@
+############################################################
+# Root .gitignore (consolidated)
+# Centralized ignore rules for backend and frontend
+############################################################
+
+# OCR model weights (exclude large params/models but include configs)
+backend/app/ocr_models/**/*.pdiparams
+*.pdiparams
+*.pdmodel
+
+# Node.js artifacts
+node_modules/
+
+# Python artifacts
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+.venv/
+backend/.venv/
+backend/htmlcov/
+
+# Frontend build artifacts
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/openapi.json
+
+# Playwright/test outputs (frontend)
+frontend/test-results/
+frontend/playwright-report/
+frontend/blob-report/
+frontend/playwright/.cache/
+frontend/playwright/.auth/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS / editor folders
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+frontend/.vscode/*
+!frontend/.vscode/extensions.json
+backend/.vscode/*
+!backend/.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Docker/local environment
+.env
+frontend/.env
+docker-compose.override.yml
+docker-compose.yml
+
+# Test artifacts (root-level)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+testcase/*
+
+# SQLite test databases (avoid committing local DB files)
+backend/test.db
+/test.db
+
+# Generated OpenAPI spec at repo root (temporary during client generation)
+/openapi.json
+
+# Backend runtime uploads
+static/uploads/
+
+# Project-specific (leave ignored for safety)
+backend/app/core/config.py
+scripts/build_and_test.ps1
