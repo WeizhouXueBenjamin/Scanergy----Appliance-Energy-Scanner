@@ -39,7 +39,7 @@ A web-based application that extracts electrical specification data from applian
 
 The application helps organizations efficiently catalog appliance energy data for compliance, analysis, and reporting purposes.
 
-**Final Report**: [Google Drive](https://docs.google.com/document/d/1nnfDLOwfLYuixmBq1BaZHEFwmtxfLkxa/edit?usp=sharing&ouid=116404257300064841223&rtpof=true&sd=true)
+**Final Report**: [Google Drive](https://drive.google.com/file/d/1UJSZLHIPAp4poG938HNv53W3YbgcDE7_/view?usp=sharing)
 
 ---
 <a id="technologies"></a>
